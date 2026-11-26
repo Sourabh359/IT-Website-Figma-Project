@@ -5,16 +5,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IT Website</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="preload" as="style"
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap">
+
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        media="print" onload="this.media='all'">
+
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-        crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
-    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" media="print"
+        onload="this.onload=null;this.media='all'">
+
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" media="print"
+        onload="this.onload=null;this.media='all'">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" media="print"
+        onload="this.onload=null;this.media='all'">
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.2.0/magnific-popup.min.css"
         integrity="sha512-lvaVbvmbHhG8cmfivxLRhemYlTT60Ly9Cc35USrpi8/m+Lf/f/T8x9kEIQq47cRj1VQIFuxTxxCcvqiQeQSHjQ=="
-        crossorigin="anonymous" referrerpolicy="no-referrer">
+        crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.onload=null;this.media='all'">
 </head>
 
 <body>
@@ -57,7 +72,8 @@
                             </div>
                         </div>
                         <div class="col-6 col-m-12 col-m-order-before picture">
-                            <img src="img/service.webp" alt="service-icon" width="525" height="499" class="img-resp">
+                            <img src="img/service.webp" alt="service-icon" fetchpriority="high" width="525" height="499"
+                                class="img-resp">
                         </div>
                     </div>
                 </div>
@@ -109,7 +125,7 @@
                 </div>
                 <div class="row">
                     <div class="col-3 col-t-6 col-p-12">
-                        <div class="service bt" data-aos="fade-right">
+                        <div class="service bt" data-aos="fade-down">
                             <h3>Software Development</h3>
                             <p>Posuere morbi leo urna molestie at elementum eu egestas.</p>
                             <a href="">Learn More ></a>
@@ -124,13 +140,13 @@
                     </div>
                     <div class="col-3 col-t-6 col-p-12">
                         <div class="service" data-aos="fade-down">
-                            <h3>System Application Development</h3>
+                            <h3>System App Development</h3>
                             <p>Posuere morbi leo urna molestie at elementum eu egestas.</p>
                             <a href="">Learn More ></a>
                         </div>
                     </div>
                     <div class="col-3 col-t-6 col-p-12">
-                        <div class="service" data-aos="fade-left">
+                        <div class="service" data-aos="fade-up">
                             <h3>Server and Network Solutions</h3>
                             <p>Posuere morbi leo urna molestie at elementum eu egestas.</p>
                             <a href="">Learn More ></a>
@@ -339,7 +355,7 @@
                 <div class="row">
                     <div class="col-6 col-t-12">
                         <img src="img/rectangle-2.webp" alt="rectangle" srcset="img/rectangle-2(2x).webp" width="610"
-                            height="380">
+                            height="380" class="img-resp">
                     </div>
                     <div class="col-6 col-t-12">
                         <div class="project-text">
@@ -361,46 +377,83 @@
                 </div>
                 <div class="row">
                     <div class="col-4 col-p-12">
-                        <div class="team" data-aos="zoom-out">
+                        <div class="team" data-aos="zoom-in">
                             <img src="img/code.webp" alt="coding" srcset="img/code2x.webp" width="380" height="250"
                                 class="img-resp">
                             <h3>SEBASTIAN DOE</h3>
                             <small>Code Expert</small>
                             <div class="social">
                                 <ul class="flex justify-center">
-                                    <li><a href="#"><span class="fab fa-facebook-f"></span></a></li>
-                                    <li><a href="#"><span class="fab fa-twitter"></span></a></li>
-                                    <li><a href="#"><span class="fab fa-linkedin-in"></span></a></li>
+                                    <li><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16"
+                                                height="16" fill="currentColor">
+                                                <path
+                                                    d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z" />
+                                            </svg></a></li>
+                                    <li><a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" width="16" height="16"
+                                                fill="currentColor">
+                                                <path
+                                                    d="M22.162 5.656a8.384 8.384 0 0 1-2.402.658A4.196 4.196 0 0 0 21.6 4c-.82.488-1.719.83-2.656 1.015a4.182 4.182 0 0 0-7.126 3.814 11.874 11.874 0 0 1-8.62-4.37 4.168 4.168 0 0 0-.566 2.103c0 1.45.738 2.731 1.86 3.481a4.168 4.168 0 0 1-1.894-.523v.052a4.185 4.185 0 0 0 3.355 4.101 4.21 4.21 0 0 1-1.89.072A4.185 4.185 0 0 0 7.97 16.65a8.394 8.394 0 0 1-6.191 1.732 11.83 11.83 0 0 0 6.41 1.88c7.693 0 11.9-6.373 11.9-11.9 0-.18-.005-.362-.013-.54a8.496 8.496 0 0 0 2.087-2.165z" />
+                                            </svg></a></li>
+                                    <li><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="16"
+                                                height="16" fill="currentColor">
+                                                <path
+                                                    d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z" />
+                                            </svg></a></li>
                                 </ul>
+
                             </div>
                         </div>
                     </div>
                     <div class="col-4 col-p-12">
-                        <div class="team" data-aos="zoom-out">
+                        <div class="team" data-aos="zoom-in">
                             <img src="img/design1.webp" alt="coding" srcset="img/design2x.webp" width="380" height="250"
                                 class="img-resp">
                             <h3>SEBASTIAN DOE</h3>
                             <p>Design Expert</p>
                             <div class="social">
                                 <ul class="flex justify-center">
-                                    <li><a href=""><span class="fab fa-facebook-f"></span></a></li>
-                                    <li><a href=""><span class="fab fa-twitter"></span></a></li>
-                                    <li><a href=""><span class="fab fa-linkedin-in"></span></a></li>
+                                    <li><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16"
+                                                height="16" fill="currentColor">
+                                                <path
+                                                    d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z" />
+                                            </svg></a></li>
+                                    <li><a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" width="16" height="16"
+                                                fill="currentColor">
+                                                <path
+                                                    d="M22.162 5.656a8.384 8.384 0 0 1-2.402.658A4.196 4.196 0 0 0 21.6 4c-.82.488-1.719.83-2.656 1.015a4.182 4.182 0 0 0-7.126 3.814 11.874 11.874 0 0 1-8.62-4.37 4.168 4.168 0 0 0-.566 2.103c0 1.45.738 2.731 1.86 3.481a4.168 4.168 0 0 1-1.894-.523v.052a4.185 4.185 0 0 0 3.355 4.101 4.21 4.21 0 0 1-1.89.072A4.185 4.185 0 0 0 7.97 16.65a8.394 8.394 0 0 1-6.191 1.732 11.83 11.83 0 0 0 6.41 1.88c7.693 0 11.9-6.373 11.9-11.9 0-.18-.005-.362-.013-.54a8.496 8.496 0 0 0 2.087-2.165z" />
+                                            </svg></a></li>
+                                    <li><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="16"
+                                                height="16" fill="currentColor">
+                                                <path
+                                                    d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z" />
+                                            </svg></a></li>
                                 </ul>
                             </div>
                         </div>
                     </div>
                     <div class="col-4 col-p-12">
-                        <div class="team" data-aos="zoom-out">
+                        <div class="team" data-aos="zoom-in">
                             <img src="img/resources1.webp" alt="coding" srcset="img/resources2x.webp" width="380"
                                 height="250" class="img-resp">
                             <h3>SEBASTIAN DOE</h3>
                             <p>Human Resources</p>
                             <div class="social">
                                 <ul class="flex justify-center">
-                                    <li><a href=""><span class="fab fa-facebook-f"></span></a></li>
-                                    <li><a href=""><span class="fab fa-twitter"></span></a></li>
-                                    <li><a href=""><span class="fab fa-linkedin-in"></span></a></li>
+                                    <li><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16"
+                                                height="16" fill="currentColor">
+                                                <path
+                                                    d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z" />
+                                            </svg></a></li>
+                                    <li><a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" width="16" height="16"
+                                                fill="currentColor">
+                                                <path
+                                                    d="M22.162 5.656a8.384 8.384 0 0 1-2.402.658A4.196 4.196 0 0 0 21.6 4c-.82.488-1.719.83-2.656 1.015a4.182 4.182 0 0 0-7.126 3.814 11.874 11.874 0 0 1-8.62-4.37 4.168 4.168 0 0 0-.566 2.103c0 1.45.738 2.731 1.86 3.481a4.168 4.168 0 0 1-1.894-.523v.052a4.185 4.185 0 0 0 3.355 4.101 4.21 4.21 0 0 1-1.89.072A4.185 4.185 0 0 0 7.97 16.65a8.394 8.394 0 0 1-6.191 1.732 11.83 11.83 0 0 0 6.41 1.88c7.693 0 11.9-6.373 11.9-11.9 0-.18-.005-.362-.013-.54a8.496 8.496 0 0 0 2.087-2.165z" />
+                                            </svg></a></li>
+                                    <li><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="16"
+                                                height="16" fill="currentColor">
+                                                <path
+                                                    d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z" />
+                                            </svg></a></li>
                                 </ul>
                             </div>
                         </div>
